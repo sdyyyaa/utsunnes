@@ -85,7 +85,7 @@
                 </div>
                 
                 <div class="back-button">
-                    <a href="index.html">Kembali ke Form Registrasi</a>
+                    <a href="index.html">Kembali  ke Form Registrasi</a>
                 </div>
             <?php else: ?>
                 <div style="text-align: center; color: #dc3545; padding: 20px;">
